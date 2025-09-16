@@ -1,0 +1,5 @@
+INDEX VERSION 1.134
+D:\LTWEB\BTChuong6.1\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2738539810.index
+\ch06_ex1_email\src\java
+D:\LTWEB\BTChuong6.1\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1782134826.index
+\ch06_ex1_email\src\java

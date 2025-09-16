@@ -1,0 +1,8 @@
+INDEX VERSION 1.4+D:\LTWEB\BaiTapChuong6.2\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+2712315288.index
+175235245.index
+2195882641.index
+3909477817.index
+1674123637.index
+2391691533.index
+295154593.index
